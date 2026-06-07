@@ -18,7 +18,7 @@ add_executable(atm_test ATMControllerTest.cpp)
 target_link_libraries(atm_test
   PRIVATE
     ATMController
-    GTest::gtest_main
+    gmock_main
 )
 
 include(GoogleTest)
