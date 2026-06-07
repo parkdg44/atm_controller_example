@@ -19,9 +19,9 @@ class ATMController {
   void selectAccount(const std::string& accountId);
 
   // Transaction
-  [[nodiscard]] int checkBalance() const;
-  [[nodiscard]] int deposit(int amount) const;
-  [[nodiscard]] int withdraw(int amount) const;
+  int checkBalance() const;
+  int deposit(int amount) const;
+  int withdraw(int amount) const;
 
   void ejectCard();
 
