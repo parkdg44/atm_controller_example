@@ -1,0 +1,4 @@
+BasedOnStyle: Google
+AlignTrailingComments:
+  Kind: Always
+  OverEmptyLines: 2
