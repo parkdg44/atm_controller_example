@@ -44,4 +44,22 @@ class InvalidStateError : public ATMException {
       : ATMException("Invalid state for this action: " + msg) {}
 };
 
+class InvalidAccountSelectionError : public ATMException {
+ public:
+  InvalidAccountSelectionError()
+      : ATMException("Invalid account selection for this card.") {}
+};
+
+class InvalidAmountError : public ATMException {
+ public:
+  explicit InvalidAmountError(const std::string& msg)
+      : ATMException("Invalid amount: " + msg) {}
+};
+
+class BankTransactionError : public ATMException {
+ public:
+  explicit BankTransactionError(const std::string& msg)
+      : ATMException("Bank transaction failed: " + msg) {}
+};
+
 #endif  // ATM_EXCEPTIONS_HPP
